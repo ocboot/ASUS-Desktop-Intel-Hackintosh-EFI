@@ -1,0 +1,231 @@
+{
+  "repo": "ASUS-Desktop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "ASUS Desktop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS Desktop Intel (30 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "asus"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/ASUS/B150",
+      "slug": "asus-b150-series-efi",
+      "title_en": "ASUS B150 Series",
+      "folder": "ASUS-B150-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B250",
+      "slug": "asus-b250-series-efi",
+      "title_en": "ASUS B250 Series",
+      "folder": "ASUS-B250-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B360",
+      "slug": "asus-b360-series-efi",
+      "title_en": "ASUS B360 Series",
+      "folder": "ASUS-B360-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B365",
+      "slug": "asus-b365-series-efi",
+      "title_en": "ASUS B365 Series",
+      "folder": "ASUS-B365-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B460",
+      "slug": "asus-b460-series-efi",
+      "title_en": "ASUS B460 Series",
+      "folder": "ASUS-B460-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B560",
+      "slug": "asus-b560-series-efi",
+      "title_en": "ASUS B560 Series",
+      "folder": "ASUS-B560-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B660",
+      "slug": "asus-b660-series-efi",
+      "title_en": "ASUS B660 Series",
+      "folder": "ASUS-B660-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B75",
+      "slug": "asus-b75-series-efi",
+      "title_en": "ASUS B75 Series",
+      "folder": "ASUS-B75-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B760",
+      "slug": "asus-b760-series-efi",
+      "title_en": "ASUS B760 Series",
+      "folder": "ASUS-B760-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B85",
+      "slug": "asus-b85-series-efi",
+      "title_en": "ASUS B85 Series",
+      "folder": "ASUS-B85-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/B860",
+      "slug": "asus-b860-series-efi",
+      "title_en": "ASUS B860 Series",
+      "folder": "ASUS-B860-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/E3 PRO GAMING V5",
+      "slug": "asus-e3-pro-gaming-v5-series-efi",
+      "title_en": "ASUS E3 PRO GAMING V5 Series",
+      "folder": "ASUS-E3-PRO-GAMING-V5-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/H110",
+      "slug": "asus-h110-series-efi",
+      "title_en": "ASUS H110 Series",
+      "folder": "ASUS-H110-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/H310",
+      "slug": "asus-h310-series-efi",
+      "title_en": "ASUS H310 Series",
+      "folder": "ASUS-H310-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/H510",
+      "slug": "asus-h510-series-efi",
+      "title_en": "ASUS H510 Series",
+      "folder": "ASUS-H510-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/H61",
+      "slug": "asus-h61-series-efi",
+      "title_en": "ASUS H61 Series",
+      "folder": "ASUS-H61-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/H610",
+      "slug": "asus-h610-series-efi",
+      "title_en": "ASUS H610 Series",
+      "folder": "ASUS-H610-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/H81",
+      "slug": "asus-h81-series-efi",
+      "title_en": "ASUS H81 Series",
+      "folder": "ASUS-H81-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/P67",
+      "slug": "asus-p67-series-efi",
+      "title_en": "ASUS P67 Series",
+      "folder": "ASUS-P67-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z170",
+      "slug": "asus-z170-series-efi",
+      "title_en": "ASUS Z170 Series",
+      "folder": "ASUS-Z170-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z270",
+      "slug": "asus-z270-series-efi",
+      "title_en": "ASUS Z270 Series",
+      "folder": "ASUS-Z270-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z370",
+      "slug": "asus-z370-series-efi",
+      "title_en": "ASUS Z370 Series",
+      "folder": "ASUS-Z370-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z390",
+      "slug": "asus-z390-series-efi",
+      "title_en": "ASUS Z390 Series",
+      "folder": "ASUS-Z390-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z490",
+      "slug": "asus-z490-series-efi",
+      "title_en": "ASUS Z490 Series",
+      "folder": "ASUS-Z490-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z590",
+      "slug": "asus-z590-series-efi",
+      "title_en": "ASUS Z590 Series",
+      "folder": "ASUS-Z590-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z690",
+      "slug": "asus-z690-series-efi",
+      "title_en": "ASUS Z690 Series",
+      "folder": "ASUS-Z690-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z77",
+      "slug": "asus-z77-series-efi",
+      "title_en": "ASUS Z77 Series",
+      "folder": "ASUS-Z77-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z790",
+      "slug": "asus-z790-series-efi",
+      "title_en": "ASUS Z790 Series",
+      "folder": "ASUS-Z790-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z87",
+      "slug": "asus-z87-series-efi",
+      "title_en": "ASUS Z87 Series",
+      "folder": "ASUS-Z87-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/ASUS/Z97",
+      "slug": "asus-z97-series-efi",
+      "title_en": "ASUS Z97 Series",
+      "folder": "ASUS-Z97-Series",
+      "version": "1.0.8"
+    }
+  ]
+}
